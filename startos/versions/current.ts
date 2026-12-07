@@ -1,40 +1,20 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 const notes = {
-  en_US: [
-    'Requires StartOS 0.4.2 or later.',
-    '',
-    "Scriptwerk's access to Bitcoin's data is limited to its RPC credentials. If Scriptwerk uses Bitcoin on this server, update Bitcoin when StartOS asks.",
-    'The Bitcoin RPC proxy accepts only the seven methods the app uses. Other methods are rejected.',
-  ].join('\n'),
-  de_DE: [
-    'Erfordert StartOS 0.4.2 oder neuer.',
-    '',
-    'Der Zugriff von Scriptwerk auf die Daten von Bitcoin ist auf dessen RPC-Zugangsdaten beschränkt. Wenn Scriptwerk Bitcoin auf diesem Server nutzt, aktualisiere Bitcoin, sobald StartOS dazu auffordert.',
-    'Der Bitcoin-RPC-Proxy nimmt nur die sieben Methoden an, die die App nutzt. Andere werden abgelehnt.',
-  ].join('\n'),
-  es_ES: [
-    'Requiere StartOS 0.4.2 o posterior.',
-    '',
-    'El acceso de Scriptwerk a los datos de Bitcoin se limita a sus credenciales RPC. Si Scriptwerk usa Bitcoin en este servidor, actualiza Bitcoin cuando StartOS lo pida.',
-    'El proxy RPC de Bitcoin acepta solo los siete métodos que usa la app. Los demás se rechazan.',
-  ].join('\n'),
-  pl_PL: [
-    'Wymaga StartOS 0.4.2 lub nowszego.',
-    '',
-    'Dostęp Scriptwerk do danych Bitcoina ogranicza się do jego danych uwierzytelniających RPC. Jeśli Scriptwerk korzysta z Bitcoina na tym serwerze, zaktualizuj Bitcoina, gdy StartOS o to poprosi.',
-    'Proxy RPC Bitcoina przyjmuje tylko siedem metod, których używa aplikacja. Pozostałe są odrzucane.',
-  ].join('\n'),
-  fr_FR: [
-    'Nécessite StartOS 0.4.2 ou une version ultérieure.',
-    '',
-    'L’accès de Scriptwerk aux données de Bitcoin se limite à ses identifiants RPC. Si Scriptwerk utilise Bitcoin sur ce serveur, mettez Bitcoin à jour lorsque StartOS le demande.',
-    'Le proxy RPC Bitcoin n’accepte que les sept méthodes utilisées par l’app. Les autres sont rejetées.',
-  ].join('\n'),
+  en_US:
+    'Updated Scriptwerk to 0.1.75. QR videos play more slowly so weaker cameras can read them, and an enlarged QR fills most of the screen; click outside it or press Esc to close it.',
+  de_DE:
+    'Scriptwerk auf 0.1.75 aktualisiert. QR-Videos laufen langsamer, damit schwächere Kameras sie lesen können, und ein vergrößerter QR füllt fast den ganzen Bildschirm; Klick daneben oder Esc schließt ihn.',
+  es_ES:
+    'Scriptwerk actualizado a 0.1.75. Los QR en vídeo avanzan más despacio para que las cámaras débiles los lean, y un QR ampliado ocupa casi toda la pantalla; pulsa fuera o Esc para cerrarlo.',
+  pl_PL:
+    'Zaktualizowano Scriptwerk do 0.1.75. QR wideo odtwarzają się wolniej, żeby słabsze kamery je odczytały, a powiększony QR zajmuje prawie cały ekran; kliknij obok albo naciśnij Esc, by zamknąć.',
+  fr_FR:
+    'Scriptwerk mis à jour en 0.1.75. Les QR vidéo avancent plus lentement pour que les caméras faibles les lisent, et un QR agrandi occupe presque tout l’écran ; cliquez à côté ou appuyez sur Échap pour le fermer.',
 }
 
 export const current = VersionInfo.of({
-  version: '0.1.74:0',
+  version: '0.1.75:0',
   releaseNotes: notes,
   migrations: {
     up: async ({ effects }) => {},
