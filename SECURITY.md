@@ -1,6 +1,6 @@
 # Security Policy
 
-This policy covers the Scriptwerk StartOS package: the code in this repository, any patches it carries, and how it configures and runs Scriptwerk. A vulnerability in Scriptwerk itself belongs with its upstream project at https://github.com/kwadde-cmyk/scriptwerk-startos; report it to the same contact below.
+This policy covers the Scriptwerk StartOS package: the code in this repository, any patches it carries, and how it configures and runs Scriptwerk. A vulnerability in Scriptwerk itself belongs with its upstream project; follow upstream's own security policy at https://github.com/kwadde-cmyk/scriptwerk-startos/blob/main/SECURITY.md.
 
 ## Reporting a vulnerability
 
